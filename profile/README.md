@@ -8,7 +8,7 @@
 
 Gentoo's packages without Portage, a package manager in C++, and a boot menu that finds your systems by itself.
 
-[Read the manual](https://github.com/aludel-linux/alembique/blob/main/docs/manual.pdf) &nbsp;·&nbsp; [The distribution](https://github.com/aludel-linux/aludel) &nbsp;·&nbsp; [What is planned](https://github.com/aludel-linux/alembique/blob/main/ROADMAP.md)
+[Read the manual](https://github.com/aludel-linux/alembique/blob/main/docs/manual.pdf) &nbsp;·&nbsp; [The distribution](https://github.com/aludel-linux/aludel)
 
 </div>
 
